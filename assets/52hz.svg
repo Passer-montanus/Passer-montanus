@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 240 68" width="960" height="272" role="img" aria-labelledby="title">
+<title id="title">52 Hz · A whale with a letter</title>
+<!-- Whale sprite from Passer-montanus/rokid-52hz, src/mac/web/whale.svg.
+MIT License
+
+Copyright (c) 2026 YodaOS Project
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+-->
+<defs>
+  <linearGradient id="sea" x2="0" y2="1">
+    <stop stop-color="#056383"/><stop offset=".5" stop-color="#01355a"/><stop offset="1" stop-color="#08223c"/>
+  </linearGradient>
+  <linearGradient id="shaft" x1=".75" y1="0" x2=".4" y2="1">
+    <stop stop-color="#5dffe7" stop-opacity=".16"/><stop offset="1" stop-color="#66ffef" stop-opacity="0"/>
+  </linearGradient>
+  <g id="type" fill-rule="evenodd">
+    <path d="M0 0h7v2H2v1h4v1h1v5H6v1H1V9H0V7h2v1h3V5H0z M10 0h5v1h1v4h-1v1h-4v2h5v2H9V5h1V4h4V2h-3v1H9V1h1z"/>
+    <path d="M20 0h2v4h3V0h2v10h-2V6h-3v4h-2z M29 3h6v2h-1v1h-1v1h-1v1h3v2h-6V8h1V7h1V6h1V5h-3z"/>
+  </g>
+  <path id="bubble" d="M1 0h3v1H1zM0 1h1v3H0zM1 4h3v1H1zM4 1h1v3H4zM1 1h1v1H1z"/>
+  <path id="glint" d="M0-3h1v2h1v1h2v1H2v1H1v2H0V2h-1V1h-2V0h2v-1h1z"/>
+  <path id="kelp" d="M0 0v-9h-2v-6h2v4h2v-8H1v-5h2v3h1v8h2v-5h2v6H6v3H4v9z"/>
+</defs>
+<style>
+@media (prefers-reduced-motion:no-preference){
+  .swim{animation:swim 4.8s ease-in-out infinite}
+  .letter{animation:swim 4.8s -.7s ease-in-out infinite}
+  .air{animation:air 6s linear infinite}
+  .b{animation-delay:-2s}.c{animation-delay:-4s}
+  @keyframes swim{0%,100%{transform:translate(-1px,2px)}50%{transform:translate(2px,-2px)}}
+  @keyframes air{0%{opacity:0;transform:translateY(12px)}20%,65%{opacity:.75}100%{opacity:0;transform:translate(4px,-19px)}}
+}
+</style>
+<rect width="240" height="68" rx="4" fill="url(#sea)"/>
+<g shape-rendering="crispEdges">
+  <path d="M66 0h24L35 60H0zM100 0h9L63 61H51zM179 0h36l-48 65h-50zM221 0h12l-42 62h-19zM44 0h9L0 45v-9z" fill="url(#shaft)"/>
+  <path d="M0 4h17v1H0zM11 7h20v1H11zM41 2h15v1H41zM72 7h10v1H72zM80 5h21v1H80zM129 2h16v1h-16zM154 6h18v1h-18zM170 4h16v1h-16zM216 2h8v1h-8z" fill="#49f3d6" opacity=".4"/>
+  <g fill="#137187">
+    <path d="M0 48h9v4h10v5h19v3h14v2h41v-3h26v-3h13v2h14v2h35v-3h17v-3h8v-2h17v-4h12v-6h5v22H0z" opacity=".5"/>
+    <use xlink:href="#kelp" transform="translate(4 64) scale(.8)"/>
+    <use xlink:href="#kelp" transform="translate(227 61) scale(.65)"/>
+    <use xlink:href="#kelp" transform="translate(234 56) scale(-.92 .92)"/>
+  </g>
+  <path fill="#041b37" d="M0 55h7v1h4v3h5v-2h5v4h15v2h19v2h55v-2h22v-3h16v1h8v2h28v-1h16v-3h10v-2h10v-2h7v-2h9v-5h4v16h-1v2h-2v2H3v-2H1v-2H0z"/>
+  <g fill="#1aa3a3"><use xlink:href="#kelp" transform="translate(216 62) scale(.49)"/><use xlink:href="#kelp" transform="translate(13 61) scale(-.44 .44)"/></g>
+  <g fill="#87eae0">
+    <g class="air"><use xlink:href="#bubble" x="127" y="29"/><path d="M122 38h2v2h-2zM133 25h1v1h-1z"/></g>
+    <g class="air b"><use xlink:href="#bubble" x="209" y="21"/><path d="M216 15h2v2h-2zM210 30h2v2h-2z"/></g>
+    <g class="air c"><use xlink:href="#bubble" x="138" y="45"/><path d="M137 54h2v2h-2zM147 40h2v2h-2z"/></g>
+    <use xlink:href="#glint" x="111" y="17"/><use xlink:href="#glint" transform="translate(22 49) scale(.7)"/>
+    <path d="M19 17h1v1h-1zM48 53h1v1h-1zM105 51h2v1h-2zM73 12h1v1h-1zM116 42h1v1h-1zM164 52h1v1h-1zM193 56h2v1h-2zM228 16h1v1h-1z"/>
+  </g>
+  <g transform="translate(26 22) scale(2.45)">
+    <use xlink:href="#type" y="1" fill="#188e99"/>
+    <use xlink:href="#type" fill="#d2fff2"/>
+  </g>
+  <g class="swim">
+    <g transform="translate(149 12) scale(1.36)">
+      <path fill="#5bd9d0" d="M0 10h4v1h3v2h2v-3h2V8h4v4h-2v2h-2v5h4v-6h2v-3h3V8h4V7h10v1h4v2h3v3h2v3h2v6h-2v3h-4v2h-5v1H20v-1h-5v-2h-4v-2H8v-3H6v-4H3v-2H1z"/>
+      <path fill="#1b9297" d="M6 16h3v3h3v2h6v2h6v2h8v3H20v-1h-5v-2h-4v-2H8v-3H6zM16 23h4v2h6v3h-3v2h-4v-2h-2z"/>
+      <path fill="#dcfff5" d="M26 24h10v-1h6v-1h3v1h-2v2h-4v2h-5v1h-8zM23 10h3V9h7v1h-6v1h-4z"/>
+      <path fill="#061c2a" d="M35 16h3v4h-3zM41 20h4v1h-4zM39 19h2v1h-2z"/>
+      <path fill="#e8fff5" d="M35 16h1v1h-1z"/>
+      <path fill="#f7a786" d="M31 20h4v1h-4z"/>
+      <path fill="#87eae0" d="M28 5h-2V3h-3V1h4v1h1zM30 4V2h2V0h4v2h-3v2zM20 4h2v2h-2zM38 3h1v2h-1z"/>
+    </g>
+  </g>
+  <g class="letter">
+    <g transform="translate(209 32) rotate(-10)">
+      <path fill="#051c36" d="M-1-1h19v14H-1z"/>
+      <path fill="#fff5d7" d="M0 0h17v12H0z"/>
+      <path fill="#f49b72" d="M0 0h2v2h2v1h2v2h5V3h2V2h2V0h2v2h-2v2h-2v1h-2v2H6V5H4V4H2V2H0zM0 11h17v1H0z"/>
+      <path fill="#ff4d51" d="M6 5h2v1h1V5h2v3h-1v1H9v1H8V9H7V8H6z"/>
+    </g>
+  </g>
+</g>
+</svg>
