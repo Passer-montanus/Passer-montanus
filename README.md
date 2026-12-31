@@ -33,6 +33,7 @@
 ┃       ┗━━ <a href="https://github.com/Passer-montanus/AIArena_2024">AI Arena 2024</a>        DQN agents for Gorge Walk          🔒
 ┗━━ <b>Tools</b>
     ┣━━ <b>Desktop Apps</b>
+    ┃   ┣━━ <a href="https://github.com/Passer-montanus/Subscribe">Subscribe</a>            Track proxy data usage on macOS
     ┃   ┗━━ <a href="https://github.com/Passer-montanus/Huiyi">Huiyi</a>                Live meeting notes on macOS        🔒
     ┗━━ <b>Typesetting</b>
         ┗━━ <a href="https://github.com/Passer-montanus/AAS_Template_LaTeX">AAS Template</a>         XeLaTeX template for Overleaf</pre>
